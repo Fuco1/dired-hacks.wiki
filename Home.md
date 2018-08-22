@@ -20,3 +20,11 @@ Open up a directory and move over a file, type in M-x dired-open-xdg and it shou
 
 M-x customize
 Type in 'dired-open' and search
+Within Dired Open Extensions click INS to insert a new one.
+Example 
+  Extension: png
+  Program: gthumb
+
+Here has to be a new line per extension
+
+
