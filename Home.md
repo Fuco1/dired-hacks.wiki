@@ -2,6 +2,8 @@ Welcome to the dired-hacks wiki!
 
 ## Dired-open notes
 
+These are some notes from my experience using dired-open.
+
 ### Install
 
 Installation under Emacs 26 using use-package
