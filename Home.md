@@ -27,4 +27,11 @@ Example
 
 Here has to be a new line per extension
 
+### Open using your default GUI application
 
+Go to customize
+Type in 'dired-open' and search
+Within Dired Open Functions click INS to insert a new one at the end
+Overwrite 'Ignore' to 'dired-open-xdg'
+
+Now dired-open should open files which are not listed in your open extensions list the the default application.
